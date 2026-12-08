@@ -1,5 +1,5 @@
 {
-  "name": "marp-ff7",
+  "name": "marp-materia-ui",
   "version": "1.0.0",
   "description": "Marp slides themed like FF7 menus (materia-ui-css)",
   "scripts": {
@@ -21,6 +21,6 @@
   "private": true,
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/habuka036/marp-ff7.git"
+    "url": "git+https://github.com/habuka036/marp-materia-ui.git"
   }
 }

@@ -1,4 +1,4 @@
-# marp-ff7
+# marp-materia-ui
 
 Marp slides styled like the 1997 FF7 menus, using [`@bruceblay/materia-ui-css`](https://github.com/bruceblay/materia-ui) (MIT, unofficial fan-made; FF7 is a trademark of Square Enix).
 
