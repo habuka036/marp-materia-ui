@@ -2668,7 +2668,7 @@ blockquote { margin: .5em 0; padding: 6px 20px; border-left: 4px solid var(--mak
 header, footer { position: absolute; left: 72px; right: 72px; font-family: var(--mako-font-pixel); font-size: 16px; color: var(--mako-ink-muted); }
 
 /* Title slide: <!-- _class: title --> */
-section.title { justify-content: center; text-align: center; }
+section.title { display: flex; flex-direction: column; justify-content: center; text-align: center; }
 section.title h1 { font-size: 84px; color: var(--mako-ink); }
 
 /* Window colour variants: <!-- class: crimson --> etc. */
