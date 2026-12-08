@@ -1,0 +1,22 @@
+{
+  "name": "marp-ff7",
+  "version": "1.0.0",
+  "description": "Marp slides themed like FF7 menus (materia-ui-css)",
+  "scripts": {
+    "build:theme": "node scripts/build-theme.mjs",
+    "build:html": "marp slides.md --theme themes/ff7.css --html -o dist/slides.html",
+    "build:pdf": "marp slides.md --theme themes/ff7.css --html --pdf --allow-local-files -o dist/slides.pdf",
+    "build:pptx": "marp slides.md --theme themes/ff7.css --html --pptx --allow-local-files -o dist/slides.pptx",
+    "build": "npm run build:theme && npm run build:html && npm run build:pdf && npm run build:pptx",
+    "watch": "marp -s . --theme themes/ff7.css --html"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "@bruceblay/materia-ui-css": "^0.1.2",
+    "@marp-team/marp-cli": "^4.5.1"
+  },
+  "private": true
+}
