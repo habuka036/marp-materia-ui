@@ -11,12 +11,16 @@
     "watch": "marp -s . --theme themes/ff7.css --html"
   },
   "keywords": [],
-  "author": "",
-  "license": "ISC",
+  "author": "habuka036",
+  "license": "MIT",
   "type": "commonjs",
   "devDependencies": {
     "@bruceblay/materia-ui-css": "^0.1.2",
     "@marp-team/marp-cli": "^4.5.1"
   },
-  "private": true
+  "private": true,
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/habuka036/marp-ff7.git"
+  }
 }

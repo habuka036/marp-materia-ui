@@ -14,3 +14,6 @@ npm run watch        # live preview
 - Per-slide window colour: `<!-- class: crimson -->` or `mako`. Title slide: `<!-- _class: title -->`.
 - Other materia-ui classes (`mako-window`, `mako-badge`, `mako-gauge`...) work in inline HTML (`--html`).
 - `scripts/with-chrome.sh` is a helper for the unprivileged ARM sandbox used to create this repo; ignore it normally.
+
+## License
+Original files: MIT (`LICENSE`). The generated theme embeds third-party material, including the **non-commercial** font Reactor7 (CC BY-NC-SA 3.0). See `NOTICE.md` before commercial use. Unofficial fan-made; *Final Fantasy VII* is a trademark of Square Enix Holdings Co., Ltd.
